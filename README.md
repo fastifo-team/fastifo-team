@@ -50,6 +50,7 @@ These six programs are demonstrations. They all serve the same company, Orvane, 
 - **Nothing to install** but Python. No account to create, no key to ask for.
 - **A person decides.** The programs prepare, sort and check. What commits the company is left to somebody.
 - **Breakdowns are expected.** Lost messages, network cut, two people clicking at the same time: each case has its test.
+- **On a computer and on a phone.** The pages have been opened and used in Chrome, Edge, Firefox and the engine of Safari.
 - **In English and in French.**
 
 ## Your turn

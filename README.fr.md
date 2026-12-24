@@ -50,6 +50,7 @@ Ces six programmes sont des démonstrations. Ils servent tous la même entrepris
 - **Rien à installer** à part Python. Aucun compte à créer, aucune clé à demander.
 - **Une personne décide.** Les programmes préparent, trient et contrôlent. Ce qui engage l'entreprise est laissé à quelqu'un.
 - **Les pannes sont prévues.** Message perdu, réseau coupé, deux personnes qui cliquent en même temps : chaque cas a son test.
+- **Sur ordinateur et sur téléphone.** Les pages ont été ouvertes et utilisées dans Chrome, Edge, Firefox et le moteur de Safari.
 - **En français et en anglais.** Le code et ses commentaires sont en anglais.
 
 ## À vous
